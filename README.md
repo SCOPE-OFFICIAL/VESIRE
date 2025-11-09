@@ -55,8 +55,8 @@ We're excited to innovate, collaborate, and build something that creates real-wo
 | Role                | Member     | GitHub                                       |
 | :------------------ | :--------- | :------------------------------------------- |
 | 🎯 **Team Lead**    | **Ananya** | [@ananya](https://github.com/Ananya570-hub)                |
-| 💻 **Developer**    | **Joel** | [@sruthi](https://github.com/joeljo777)                |
-| 🎨 **UI/UX Designer** | **Sruthi**   | [@joel](https://github.com/Sruthi-SK1)                  |
+| 💻 **Developer**    | **Joel** |        [@joel](https://github.com/Sruthi-SK1)          |
+| 🎨 **UI/UX Designer** | **Sruthi**   |   [@sruthi](https://github.com/joeljo777)               |
 | 🤖 **Frontend Dev**    | **Srijan** | [@srijan](https://github.com/srijansrivastava03)                |
 | ⚙️ **Backend Dev**  | **Rohan**  | [@ROHANBAIJU](https://github.com/ROHANBAIJU) |
 
