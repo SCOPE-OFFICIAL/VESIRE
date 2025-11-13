@@ -373,10 +373,9 @@ Total: 34 disease classes covering major crops (Apple, Tomato, Potato, Corn, Ric
 | **Recall**   | `64.1%`   | Ability to find all relevant instances            |
 | **Model Size** | `5.95 MB` | Optimized for mobile deployment (TFLite)          |
 | **Inference**| `~200ms`  | On mid-range Android devices                      |
-| **Dataset**  | `3,000+(for training)`  | Images from the PlantDoc dataset across 34 classes|
+| **Dataset**  | `3,000+(for training)`  | Images from the PlantDoc dataset across 34 classes with 100 epochs training|
 
 ---
-
 ## 🗺️ Roadmap
 
 - [x] **Phase 1: MVP (Completed)**
